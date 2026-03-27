@@ -1,6 +1,6 @@
 from datetime import datetime
 from config.database import db
-from bson import ObjectId
+#from bson import ObjectId
 
 class User:
     collection = db.users
